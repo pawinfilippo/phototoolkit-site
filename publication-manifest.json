@@ -1,0 +1,58 @@
+{
+  "allowed_external_links": [
+    "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+    "https://pawinfilippo.github.io/phototoolkit-site/",
+    "https://pawinfilippo.github.io/phototoolkit-site/privacy/",
+    "https://pawinfilippo.github.io/phototoolkit-site/support/",
+    "https://pawinfilippo.github.io/phototoolkit-site/th/",
+    "https://pawinfilippo.github.io/phototoolkit-site/th/privacy/",
+    "https://pawinfilippo.github.io/phototoolkit-site/th/support/",
+    "https://policies.google.com/privacy",
+    "mailto:santapay.apps@gmail.com"
+  ],
+  "files": [
+    {
+      "path": ".nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "assets/favicon.svg",
+      "sha256": "76ace67bf630fda2ee66785a8d05048b74e1cac41b8c222a0e3d0a94628c032d"
+    },
+    {
+      "path": "assets/site.css",
+      "sha256": "d3025647a7354e7cc7f028baf0dad9bf305dd27c39ecf8a80012e7bffca01240"
+    },
+    {
+      "path": "index.html",
+      "sha256": "ee2c3d09289b345cad87ebc0f76664c629c9374430060ab17fef5a120e13d238"
+    },
+    {
+      "path": "privacy/index.html",
+      "sha256": "b79cab18d73b33aee048689739949dbe760521b34898f4c7784c32d7e0aed99f"
+    },
+    {
+      "path": "robots.txt",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "support/index.html",
+      "sha256": "1aa1654191bbf57c9839dca2a41a7a6b59327fa3e6e134b62ca2bd96d5e54d5f"
+    },
+    {
+      "path": "th/index.html",
+      "sha256": "eb5d05987c125d1e656770ebb85d778a184ffa60200d110a103440e71458ffde"
+    },
+    {
+      "path": "th/privacy/index.html",
+      "sha256": "8bb3953688e8d85060f6814e4fa1cd57352d8c380efd1a4caa08d83a1bae0bc7"
+    },
+    {
+      "path": "th/support/index.html",
+      "sha256": "5ce224353d2f2565727aac73126ede377a487c87819f9d2b4e33876f66cb5206"
+    }
+  ],
+  "generator": "PhotoToolkit publication/site/tools/site.py",
+  "mode": "publish",
+  "schema_version": 1
+}

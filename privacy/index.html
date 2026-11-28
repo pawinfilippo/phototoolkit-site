@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Photo Toolkit</title>
+  <meta name="description" content="How Photo Toolkit handles photos, outputs, local settings, history, diagnostics, support messages, and website requests.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pawinfilippo.github.io/phototoolkit-site/privacy/">
+  <link rel="alternate" hreflang="th" href="https://pawinfilippo.github.io/phototoolkit-site/th/privacy/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../" aria-label="Photo Toolkit">
+        <span class="brand-mark" aria-hidden="true">PT</span>
+        <span>Photo Toolkit</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../">Home</a>
+<a href="./" aria-current="page">Privacy</a>
+<a href="../support/">Support</a>
+      </nav>
+      <a class="language-link" href="../th/privacy/" lang="th" hreflang="th">ไทย</a>
+    </div>
+  </header>
+  <main id="main-content">
+  <header class="page-heading">
+    <p class="eyebrow">Photo Toolkit for Android</p>
+    <h1>Privacy Policy</h1>
+    <p class="lead">Effective date: 2026-11-28. This policy describes Photo Toolkit 1.0.0 for Android (com.notemindstudio.phototoolkit) and this information website.</p>
+  </header>
+
+  <div class="content-stack">
+    <section class="content-section" id="summary">
+<h2>Summary</h2>
+<p>Photo Toolkit is provided by Santapay Corporation. The app processes photos, creates PDFs, extracts printed text, and derives action suggestions on your Android device. It has no Photo Toolkit account, advertising, behavioral analytics, telemetry pipeline, cloud-processing service, or automatic upload.</p>
+<p>The app opens source photos read-only and never modifies or deletes them. A confirmed image or PDF task creates a new output. Extracting text does not create a file automatically.</p>
+
+
+</section>
+<section class="content-section" id="sources-and-access">
+<h2>Photos, documents, and Android access</h2>
+<p>You choose photos through Android Photo Picker or share images from another app. Android or the source app gives Photo Toolkit scoped content references and read access. The app uses those references to show bounded previews and facts, complete the selected task, and check that content is still available. Access can later be revoked by Android or the provider.</p>
+<p>The current task may keep a bounded reference string in Android saved state so the screen can recover after recreation. Source references, source bytes, photo metadata values, and thumbnails are not stored in History or Settings.</p>
+<p>Two bounded private journals help the app safely release persistable Android read grants: one for selected sources and one for PDF outputs still needed by live Results or History. These journals contain references only, are excluded from Android backup and device transfer, and are reconciled when access is no longer needed. Images shared into the app use temporary sender access and never enter these journals.</p>
+
+
+</section>
+<section class="content-section" id="new-outputs">
+<h2>New outputs and destinations</h2>
+<p>On Android 10 and newer, confirmed image tasks normally create new MediaStore files under Pictures/Photo Toolkit, while automatic PDFs use Documents/Photo Toolkit. On Android 8–9, you select a directory or document destination through Android&#x27;s system interface. Photo Toolkit creates new children and does not search for an existing file to overwrite.</p>
+<p>If you choose a document provider, that provider controls the saved file and may synchronize it under its own terms. Saved outputs remain until you or the provider removes them. Clearing History or temporary files does not delete them. Uninstalling Photo Toolkit does not necessarily remove public MediaStore or provider-owned outputs.</p>
+
+
+</section>
+<section class="content-section" id="local-storage">
+<h2>Temporary files, History, settings, and backup</h2>
+<p>Processing can create temporary images, PDF data, and preview derivatives in app-private cache. Android may evict cache, and you can use Clear temporary files when no task is active. This control is limited to app-owned processing, PDF, and preview cache; it does not delete sources, committed outputs, History, preferences, recipe favorites, or OCR models.</p>
+<p>When Save History is on, the app stores a bounded private list of eligible image and PDF jobs, with operation and status facts plus lightweight references to committed outputs. History contains no source reference, source media, thumbnail, OCR text, source metadata value, temporary path, or raw error. Turning History off affects later jobs only. Clearing History removes the list, not the saved outputs. History is excluded from Android backup and device transfer.</p>
+<p>App-private preferences store allowlisted choices such as appearance, new-task defaults, future-History choice, first-use note state, and favorite built-in recipe identifiers. They contain no media bytes, media references, OCR text, metadata values, account ID, or usage metric. These safe preferences are eligible for Android backup or device transfer when enabled by your device or account provider, and may be restored under that provider&#x27;s rules.</p>
+
+
+</section>
+<section class="content-section" id="ocr-and-suggestions">
+<h2>Printed text, OCR models, and suggestions</h2>
+<p>Printed English or Thai text remains only in the live OCR task. It is not written to History, preferences, saved state, files, logs, analytics, or cloud storage. You can explicitly copy text to Android&#x27;s clipboard or share it with another app; Android and the recipient then control that copy.</p>
+<p>English and Thai recognition models are bundled with the app. Verified working copies contain no user photo or recognized text and are stored in an app-private area excluded from backup.</p>
+<p>Action suggestions are derived locally from already loaded, bounded facts. Suggestion and dismissal state is live-only and is not stored in History, Settings, analytics, or a server.</p>
+
+
+</section>
+<section class="content-section" id="diagnostics">
+<h2>Optional diagnostic export</h2>
+<p>From Settings, you can choose to prepare a small text report. Photo Toolkit first explains what may be included. The report can contain app version, Android API level, coarse device and memory-pressure categories, and up to 20 recent terminal History summaries using closed operation, duration-bucket, count, and safe-status values.</p>
+<p>The report excludes photos, thumbnails, source and output references, paths, filenames, providers, OCR text, GPS, Exif or other media metadata, exact timestamps and durations, device or install identifiers, manufacturer and model, raw errors, exception messages, and stack traces.</p>
+<p>The report is held in bounded memory until you choose an Android document destination. Photo Toolkit does not cache, retain, automatically share, or upload it, and does not take a persistent grant to the exported document. The chosen provider controls the copy. A failed provider write may leave an incomplete document because the app will not risk deleting an unknown provider reference.</p>
+
+
+</section>
+<section class="content-section" id="explicit-transfers">
+<h2>Data leaves Photo Toolkit only through actions you choose</h2>
+<p>The Android app has no automatic transfer to a Photo Toolkit server. Data can leave the app when you explicitly use Android surfaces or contact support.</p>
+<ul>
+<li>Share gives a selected recipient temporary read access to committed images or PDFs, or sends the OCR text you selected.</li>
+<li>Open gives a compatible app read access to a committed output.</li>
+<li>Copy places selected OCR text on Android&#x27;s clipboard, where other apps or platform features may be able to read it.</li>
+<li>Android 8–9 destinations, PDF recovery, and diagnostic export write to the document provider you choose.</li>
+<li>A voluntary support email sends only the information and attachments that you decide to send through the approved support provider.</li>
+</ul>
+
+</section>
+<section class="content-section" id="network-and-permissions">
+<h2>Permissions, network access, accounts, and advertising</h2>
+<p>Normal selection uses Android Photo Picker. Photo Toolkit requests no broad photo-library or storage permission and no Android Internet permission. Incoming sharing uses the scoped access supplied by the sending app.</p>
+<p>The app has no account system, ads, behavioral analytics, tracking SDK, subscription, cloud API, or automatic diagnostic upload. Santapay Corporation does not operate a server that receives your photos, PDFs, OCR text, or app History in the current release, and does not sell those contents.</p>
+
+
+</section>
+<section class="content-section" id="platform-quality">
+<h2>Android and Google Play quality data</h2>
+<p>If you obtain the app through Google Play and choose to share Android usage and diagnostics, Android or Google Play may collect platform technical-quality data such as crashes, app-not-responding events, and performance signals under Google&#x27;s terms. An authorized Play Console operator may see aggregated or issue-level quality information supplied by that platform.</p>
+<p>Photo Toolkit does not add its own crash-reporting or analytics SDK and does not deliberately add photos, OCR text, filenames, or content references to platform diagnostic events. Google and Android control their platform report fields, retention, user choices, and deletion tools.</p>
+
+
+</section>
+<section class="content-section" id="website-and-support">
+<h2>This website and voluntary support</h2>
+<p>This is a static site with no account, form, advertising, analytics script, tracking pixel, external font, or cookie set by Photo Toolkit site code. The configured host, GitHub Pages, may process ordinary web-server information such as IP address, request time, requested page, browser user agent, referrer, and security logs under its own terms.</p>
+<p>If you email support, Google Gmail processes the sender address, message, headers, and attachments needed to deliver and manage that request. Authorized support access is limited to resolving the request, maintaining security, and improving the app with de-identified engineering notes where practical. Do not send original photos or documents, filenames, paths, URI values, OCR or clipboard text, location or metadata, identifiers, credentials, raw logs, stack traces, database or memory dumps, or screenshots containing personal material. Sensitive material sent by mistake will be isolated and deleted as soon as practical rather than copied into public engineering systems.</p>
+<p>Support messages and attachments are deleted within 90 days after the last support activity, unless longer retention is required for security or a legal obligation. De-identified engineering notes may be retained to improve the app. You may request deletion through santapay.apps@gmail.com. The provider may retain limited records when required for security, abuse prevention, or law.</p>
+
+<ul class="policy-links">
+<li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="privacy-policy">Website host privacy notice</a></li>
+<li><a href="https://policies.google.com/privacy" rel="privacy-policy">Support provider privacy notice</a></li>
+</ul>
+</section>
+<section class="content-section" id="retention-and-deletion">
+<h2>Retention and deletion</h2>
+<p>You control saved outputs through Android or their document provider. Within Photo Toolkit, History and temporary files have separate clear actions. Clearing app data or uninstalling removes the app&#x27;s private on-device copy of settings, History, cache, and grant journals, but public or provider-owned outputs can remain.</p>
+<p>Eligible safe preferences may remain in Android or provider-managed backup and may be restored. History and both grant journals are excluded from backup. Live OCR text and suggestions end with their task or process. A diagnostic report is not retained by Photo Toolkit after export; the exported document remains until you or its provider removes it.</p>
+<p>Photo Toolkit has no server-side account or developer-operated media store, so there is no cloud photo profile to delete. Website-host and voluntary support records follow the provider and retention terms above.</p>
+
+
+</section>
+<section class="content-section" id="children">
+<h2>Children</h2>
+<p>Photo Toolkit is a general utility and is not designed to collect personal information from children. The Android app has no account, ads, analytics SDK, or automatic developer-operated collection. A parent or guardian should contact support for a deletion request concerning a voluntary message sent by a child.</p>
+
+
+</section>
+<section class="content-section" id="changes-and-contact">
+<h2>Changes and contact</h2>
+<p>Material changes to data handling will be reflected in this policy and relevant store disclosures before the changed release is distributed. The effective date above identifies this version.</p>
+<p>Developer: Santapay Corporation. Privacy and support contact: santapay.apps@gmail.com.</p>
+
+
+</section>
+  </div>
+</main>
+  <footer class="site-footer">
+    <p>© Santapay Corporation. Photo Toolkit processes photos on your Android device.</p>
+    <p class="package-name">com.notemindstudio.phototoolkit</p>
+  </footer>
+</body>
+</html>
