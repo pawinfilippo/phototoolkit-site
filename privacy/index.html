@@ -32,9 +32,9 @@
   <header class="page-heading">
     <p class="eyebrow">Photo Toolkit for Android</p>
     <h1>Privacy Policy</h1>
-    <p class="lead">Effective date: 2026-11-28. This policy describes Photo Toolkit 1.0.0 for Android (com.notemindstudio.phototoolkit) and this information website.</p>
+    <p class="lead">Effective date: 2026-12-16. This policy describes Photo Toolkit 1.1.0 for Android (com.notemindstudio.phototoolkit) and this information website.</p>
   </header>
-
+  <section class="content-section" aria-labelledby="policy-versions"><h2 id="policy-versions">Policy versions</h2><p>This updated policy applies to Photo Toolkit 1.1.0. The policy for Photo Toolkit 1.0.0 remains available below.</p><p><a href="1.0/">Privacy policy for Photo Toolkit 1.0.0 (effective 2026-11-28)</a></p></section>
   <div class="content-stack">
     <section class="content-section" id="summary">
 <h2>Summary</h2>
@@ -45,7 +45,7 @@
 </section>
 <section class="content-section" id="sources-and-access">
 <h2>Photos, documents, and Android access</h2>
-<p>You choose photos through Android Photo Picker or share images from another app. Android or the source app gives Photo Toolkit scoped content references and read access. The app uses those references to show bounded previews and facts, complete the selected task, and check that content is still available. Access can later be revoked by Android or the provider.</p>
+<p>You choose photos through Android Photo Picker or share images from another app. Android or the source app gives Photo Toolkit scoped content references and read access. The app uses those references to show bounded previews and facts, complete the selected task, and check that content is still available. Access can later be revoked by Android or the provider. You can also choose a PDF through Android&#x27;s document picker or explicitly open the system camera for a scan. The camera receives a temporary app-owned capture destination and follows its own privacy settings; Photo Toolkit processes the returned capture locally.</p>
 <p>The current task may keep a bounded reference string in Android saved state so the screen can recover after recreation. Source references, source bytes, photo metadata values, and thumbnails are not stored in History or Settings.</p>
 <p>Two bounded private journals help the app safely release persistable Android read grants: one for selected sources and one for PDF outputs still needed by live Results or History. These journals contain references only, are excluded from Android backup and device transfer, and are reconciled when access is no longer needed. Images shared into the app use temporary sender access and never enter these journals.</p>
 
@@ -60,7 +60,7 @@
 </section>
 <section class="content-section" id="local-storage">
 <h2>Temporary files, History, settings, and backup</h2>
-<p>Processing can create temporary images, PDF data, and preview derivatives in app-private cache. Android may evict cache, and you can use Clear temporary files when no task is active. This control is limited to app-owned processing, PDF, and preview cache; it does not delete sources, committed outputs, History, preferences, recipe favorites, or OCR models.</p>
+<p>Processing can create temporary working images, camera captures, scan pages, pending scan or cutout copies, PDF data and preview derivatives in app-private cache. Android may evict cache. Clear temporary files covers these app-owned areas and is blocked while work or a scan/cutout draft or save picker still owns them. It does not delete sources, committed outputs, History, preferences, recipe favorites or OCR models.</p>
 <p>When Save History is on, the app stores a bounded private list of eligible image and PDF jobs, with operation and status facts plus lightweight references to committed outputs. History contains no source reference, source media, thumbnail, OCR text, source metadata value, temporary path, or raw error. Turning History off affects later jobs only. Clearing History removes the list, not the saved outputs. History is excluded from Android backup and device transfer.</p>
 <p>App-private preferences store allowlisted choices such as appearance, new-task defaults, future-History choice, first-use note state, and favorite built-in recipe identifiers. They contain no media bytes, media references, OCR text, metadata values, account ID, or usage metric. These safe preferences are eligible for Android backup or device transfer when enabled by your device or account provider, and may be restored under that provider&#x27;s rules.</p>
 
@@ -68,8 +68,10 @@
 </section>
 <section class="content-section" id="ocr-and-suggestions">
 <h2>Printed text, OCR models, and suggestions</h2>
-<p>Printed English or Thai text remains only in the live OCR task. It is not written to History, preferences, saved state, files, logs, analytics, or cloud storage. You can explicitly copy text to Android&#x27;s clipboard or share it with another app; Android and the recipient then control that copy.</p>
-<p>English and Thai recognition models are bundled with the app. Verified working copies contain no user photo or recognized text and are stored in an app-private area excluded from backup.</p>
+<p>In Extract text, recognized text remains in the live task unless you explicitly copy it to Android&#x27;s clipboard or share it with another app. This standalone action creates no text file automatically and does not put recognized text in History, preferences, saved state, logs, analytics, or a cloud service. Android and the recipient control copies you choose to send.</p>
+<p>Scanned PDFs are image-only by default. If you turn on Searchable PDF before saving, recognition runs on your device and the recognized text is embedded in the temporary PDF and the new PDF you save. Anyone who receives that PDF may be able to search or copy its text. OCR can make mistakes; review sensitive content before sharing. A chosen document provider may synchronize the saved PDF under its own terms. Clearing History or temporary files does not delete that saved copy.</p>
+<p>The app bundles 13 recognition models, including English and Thai, which are used together by default. You can import an optional model or language ZIP that you already have through Android&#x27;s file picker. Photo Toolkit accepts only catalogued models with the expected size and checksum. Model working copies, imported models and one recent language code are kept in app-private storage excluded from Android backup. They contain no user photo or recognized text. You can remove optional models from Choose language; clearing app data or uninstalling removes the local copies. Clear temporary files does not remove models.</p>
+<p>Download in browser is optional and opens the selected model&#x27;s pinned GitHub URL in your system browser. The browser, GitHub and their providers may receive the language/model code and ordinary request information such as IP address and browser details under their own privacy terms. No photo, recognized text, document reference or typed language-search query is attached. You return to the app and select the downloaded file for verification. Photo Toolkit has no in-app downloader, automatic model request or Android Internet permission. Existing model files can be imported entirely offline.</p>
 <p>Action suggestions are derived locally from already loaded, bounded facts. Suggestion and dismissal state is live-only and is not stored in History, Settings, analytics, or a server.</p>
 
 
@@ -84,12 +86,13 @@
 </section>
 <section class="content-section" id="explicit-transfers">
 <h2>Sharing, exports, and Android backup</h2>
-<p>The Android app does not automatically send data to a Photo Toolkit server. Sharing, opening, copying, exporting, and contacting support are actions you choose. Android may also automatically back up or transfer eligible app settings when those features are enabled; see the settings and backup section above.</p>
+<p>The Android app does not automatically send data to a Photo Toolkit server. Sharing, opening, copying, exporting, requesting a model in the browser, and contacting support are actions you choose. Android may also automatically back up or transfer eligible app settings when those features are enabled; see the settings and backup section above.</p>
 <ul>
-<li>Share gives a selected recipient temporary read access to committed images or PDFs, or sends the OCR text you selected.</li>
+<li>Share gives a selected recipient temporary read access to committed images or PDFs, including any recognized text you chose to embed in a searchable PDF, or sends the OCR text you selected.</li>
 <li>Open gives a compatible app read access to a committed output.</li>
 <li>Copy places selected OCR text on Android&#x27;s clipboard, where other apps or platform features may be able to read it.</li>
 <li>Android 8–9 destinations, PDF recovery, and diagnostic export write to the document provider you choose.</li>
+<li>Download in browser opens the selected model&#x27;s GitHub URL in an external browser; the browser and service handle the request under their own terms.</li>
 <li>A voluntary support email sends only the information and attachments that you decide to send through the approved support provider.</li>
 </ul>
 
@@ -122,7 +125,7 @@
 <section class="content-section" id="retention-and-deletion">
 <h2>Retention and deletion</h2>
 <p>You control saved outputs through Android or their document provider. Within Photo Toolkit, History and temporary files have separate clear actions. Clearing app data or uninstalling removes the app&#x27;s private on-device copy of settings, History, cache, and grant journals, but public or provider-owned outputs can remain.</p>
-<p>Eligible safe preferences may remain in Android or provider-managed backup and may be restored. History and both grant journals are excluded from backup. Live OCR text and suggestions end with their task or process. A diagnostic report is not retained by Photo Toolkit after export; the exported document remains until you or its provider removes it.</p>
+<p>Eligible safe preferences may remain in Android or provider-managed backup and may be restored. History, both grant journals, model working copies, optional models and the recent language code are excluded from backup. Standalone OCR text and suggestions end with their task or process. Recognized text that you include in a saved searchable PDF remains with that PDF until you or its provider removes it. A diagnostic report is not retained by Photo Toolkit after export; the exported document remains until you or its provider removes it.</p>
 <p>Photo Toolkit has no server-side account or developer-operated media store, so there is no cloud photo profile to delete. Website-host and voluntary support records follow the provider and retention terms above.</p>
 
 

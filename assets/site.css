@@ -138,6 +138,7 @@ a:focus-visible {
 main {
   width: min(calc(100% - 32px), var(--max-width));
   margin: 0 auto;
+  overflow-wrap: anywhere;
 }
 
 .hero,

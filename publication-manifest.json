@@ -3,9 +3,11 @@
     "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
     "https://pawinfilippo.github.io/phototoolkit-site/",
     "https://pawinfilippo.github.io/phototoolkit-site/privacy/",
+    "https://pawinfilippo.github.io/phototoolkit-site/privacy/1.0/",
     "https://pawinfilippo.github.io/phototoolkit-site/support/",
     "https://pawinfilippo.github.io/phototoolkit-site/th/",
     "https://pawinfilippo.github.io/phototoolkit-site/th/privacy/",
+    "https://pawinfilippo.github.io/phototoolkit-site/th/privacy/1.0/",
     "https://pawinfilippo.github.io/phototoolkit-site/th/support/",
     "https://policies.google.com/privacy",
     "mailto:santapay.apps@gmail.com"
@@ -21,15 +23,19 @@
     },
     {
       "path": "assets/site.css",
-      "sha256": "d3025647a7354e7cc7f028baf0dad9bf305dd27c39ecf8a80012e7bffca01240"
+      "sha256": "eee1ff45bb417578afaec0dd362edeeddd29908bde6dbaa589c34198776b626e"
     },
     {
       "path": "index.html",
       "sha256": "ee2c3d09289b345cad87ebc0f76664c629c9374430060ab17fef5a120e13d238"
     },
     {
+      "path": "privacy/1.0/index.html",
+      "sha256": "1d757b71a3e9184590d978be6b78bb623ededede611303ce9f345355885ed9fc"
+    },
+    {
       "path": "privacy/index.html",
-      "sha256": "c2de2b732e37b75867aa01a5a14fc3666162bcfcd1e9f5e0fdaf7a6f6e7eabee"
+      "sha256": "246a8cb459b2288efcbcff9d32b3ad14e78a1180a3de9fb820f42b43ec48acc7"
     },
     {
       "path": "robots.txt",
@@ -44,8 +50,12 @@
       "sha256": "eb5d05987c125d1e656770ebb85d778a184ffa60200d110a103440e71458ffde"
     },
     {
+      "path": "th/privacy/1.0/index.html",
+      "sha256": "539aa36b4347a8d1d295ebebec787199b9c8ad3a2df0272421b671cec6fd2ae2"
+    },
+    {
       "path": "th/privacy/index.html",
-      "sha256": "a3e5c2fc82e69d16ea325f7beb1bdd97d1986c5e3bda06384db1acabd71b0389"
+      "sha256": "cfa779c02fb7d044ebbccac7a482e2997f6969fd4dfc2bb8ba2542de60bccb5b"
     },
     {
       "path": "th/support/index.html",
